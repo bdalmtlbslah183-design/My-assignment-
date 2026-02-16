@@ -1,0 +1,122 @@
+/* =========================================
+   1. Global Styles 
+   ========================================= */
+
+* {
+  box-sizing: border-box; /* يمنع مشاكل العرض عند إضافة Padding */
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif; /* خطوط أكثر حداثة */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #fcfcfc;
+  direction: ltr; 
+  color: #333;
+}
+
+/* =========================================
+   2. Header Section
+   ========================================= */
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 5px solid #d35400;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem; /* استخدام rem أفضل للتجاوب */
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   3. Main Content Structure
+   ========================================= */
+
+main {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+/* =========================================
+   4. Benefits List Section
+   ========================================= */
+
+#benefits {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+#benefits ul {
+  list-style-type: square;
+  padding-left: 25px; /* استخدام padding بدل margin للتدقيق */
+  margin: 0;
+}
+
+#benefits li {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+#benefits li:hover {
+  color: #d35400;
+}
+
+/* =========================================
+   5. Blockquotes (Quotes Section)
+   ========================================= */
+
+blockquote {
+  font-style: italic;
+  margin: 40px 0;
+  padding: 20px 30px;
+  background-color: #f9f9f9;
+  border-left: 8px solid #d35400; /* محاذاة لليسار للإنجليزية */
+  font-size: 1.2em;
+  color: #555;
+}
+
+blockquote cite {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.85em;
+  color: #7f8c8d;
+  font-weight: bold;
+}
+
+/* =========================================
+   6. Footer Section
+   ========================================= */
+
+footer {
+  background-color: #222;
+  color: #bbb;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95em;
+}
